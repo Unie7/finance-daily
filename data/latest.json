@@ -1,32 +1,30 @@
 {
-  "errors": {
-    "treasury": "财政部收益率曲线抓取失败：请求失败(HTTP 404) https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2025/all?type=daily_treasury_yield_curve&field_tdr_date_value=2025&page&_format=csv"
-  },
-  "generated_at": "2026-12-03T22:32:25Z",
+  "errors": {},
+  "generated_at": "2026-12-04T21:43:40Z",
   "indicators": {
     "BRENT": {
-      "as_of": "2026-12-03",
-      "change": -2.4,
+      "as_of": "2026-12-04",
+      "change": -1.47,
       "title": "布伦特原油",
       "unit": "美元/桶",
-      "value": 92.93
+      "value": 91.47
     },
     "DXY": {
-      "as_of": "2026-12-03",
-      "change": 0.23,
+      "as_of": "2026-12-04",
+      "change": -0.079,
       "title": "美元指数",
       "unit": "",
-      "value": 105.025
+      "value": 104.915
     },
     "EFFR": {
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "change": null,
       "title": "有效联邦基金利率",
       "unit": "%",
       "value": 3.89
     },
     "FED_TARGET": {
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "change": null,
       "high": 4.0,
       "low": 3.75,
@@ -34,16 +32,52 @@
       "unit": "%",
       "value": "3.75-4.00"
     },
-    "WTI": {
+    "US10Y": {
       "as_of": "2026-12-03",
-      "change": -2.63,
+      "change": 0.01,
+      "title": "美债10年期",
+      "unit": "%",
+      "value": 5.08
+    },
+    "US2Y": {
+      "as_of": "2026-12-03",
+      "change": 0.0,
+      "title": "美债2年期",
+      "unit": "%",
+      "value": 4.86
+    },
+    "US30Y": {
+      "as_of": "2026-12-03",
+      "change": 0.0,
+      "title": "美债30年期",
+      "unit": "%",
+      "value": 5.42
+    },
+    "US3M": {
+      "as_of": "2026-12-03",
+      "change": 0.01,
+      "title": "美债3月期",
+      "unit": "%",
+      "value": 4.34
+    },
+    "US5Y": {
+      "as_of": "2026-12-03",
+      "change": 0.01,
+      "title": "美债5年期",
+      "unit": "%",
+      "value": 4.92
+    },
+    "WTI": {
+      "as_of": "2026-12-04",
+      "change": -1.33,
       "title": "WTI原油",
       "unit": "美元/桶",
-      "value": 84.36
+      "value": 83.03
     }
   },
   "sources": {
     "nyfed": "Federal Reserve Bank of New York",
-    "quotes": "CNBC"
+    "quotes": "CNBC",
+    "treasury": "U.S. Treasury"
   }
 }
