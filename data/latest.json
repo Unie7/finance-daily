@@ -1,30 +1,30 @@
 {
   "errors": {},
-  "generated_at": "2026-12-14T09:18:46Z",
+  "generated_at": "2026-12-15T15:13:09Z",
   "indicators": {
     "BRENT": {
-      "as_of": "2026-12-14",
-      "change": 0.84,
+      "as_of": "2026-12-15",
+      "change": -1.05,
       "title": "布伦特原油",
       "unit": "美元/桶",
-      "value": 85.61
+      "value": 83.73
     },
     "DXY": {
-      "as_of": "2026-12-14",
-      "change": 0.197,
+      "as_of": "2026-12-15",
+      "change": -0.029,
       "title": "美元指数",
       "unit": "",
-      "value": 105.37
+      "value": 105.555
     },
     "EFFR": {
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-14",
       "change": null,
       "title": "有效联邦基金利率",
       "unit": "%",
       "value": 4.14
     },
     "FED_TARGET": {
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-14",
       "change": null,
       "high": 4.25,
       "low": 4.0,
@@ -33,46 +33,46 @@
       "value": "4.00-4.25"
     },
     "US10Y": {
-      "as_of": "2026-12-11",
-      "change": -0.05,
+      "as_of": "2026-12-14",
+      "change": -0.02,
       "title": "美债10年期",
       "unit": "%",
-      "value": 4.88
+      "value": 4.86
     },
     "US2Y": {
-      "as_of": "2026-12-11",
-      "change": -0.04,
+      "as_of": "2026-12-14",
+      "change": -0.02,
       "title": "美债2年期",
       "unit": "%",
-      "value": 4.74
+      "value": 4.72
     },
     "US30Y": {
-      "as_of": "2026-12-11",
-      "change": -0.04,
+      "as_of": "2026-12-14",
+      "change": -0.02,
       "title": "美债30年期",
       "unit": "%",
-      "value": 5.26
+      "value": 5.24
     },
     "US3M": {
-      "as_of": "2026-12-11",
-      "change": 0.01,
+      "as_of": "2026-12-14",
+      "change": 0.02,
       "title": "美债3月期",
       "unit": "%",
-      "value": 4.37
+      "value": 4.39
     },
     "US5Y": {
-      "as_of": "2026-12-11",
-      "change": -0.05,
+      "as_of": "2026-12-14",
+      "change": -0.03,
       "title": "美债5年期",
       "unit": "%",
-      "value": 4.73
+      "value": 4.7
     },
     "WTI": {
-      "as_of": "2026-12-14",
-      "change": 0.79,
+      "as_of": "2026-12-15",
+      "change": -0.83,
       "title": "WTI原油",
       "unit": "美元/桶",
-      "value": 77.99
+      "value": 76.69
     }
   },
   "sources": {
