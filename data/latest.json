@@ -1,20 +1,20 @@
 {
   "errors": {},
-  "generated_at": "2026-12-15T15:13:09Z",
+  "generated_at": "2026-12-16T09:24:33Z",
   "indicators": {
     "BRENT": {
-      "as_of": "2026-12-15",
-      "change": -1.05,
+      "as_of": "2026-12-16",
+      "change": 0.51,
       "title": "布伦特原油",
       "unit": "美元/桶",
-      "value": 83.73
+      "value": 83.68
     },
     "DXY": {
-      "as_of": "2026-12-15",
-      "change": -0.029,
+      "as_of": "2026-12-16",
+      "change": 0.545,
       "title": "美元指数",
       "unit": "",
-      "value": 105.555
+      "value": 105.93
     },
     "EFFR": {
       "as_of": "2026-12-14",
@@ -33,46 +33,46 @@
       "value": "4.00-4.25"
     },
     "US10Y": {
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "change": -0.02,
       "title": "美债10年期",
       "unit": "%",
-      "value": 4.86
+      "value": 4.84
     },
     "US2Y": {
-      "as_of": "2026-12-14",
-      "change": -0.02,
+      "as_of": "2026-12-15",
+      "change": -0.05,
       "title": "美债2年期",
       "unit": "%",
-      "value": 4.72
+      "value": 4.67
     },
     "US30Y": {
-      "as_of": "2026-12-14",
-      "change": -0.02,
+      "as_of": "2026-12-15",
+      "change": 0.0,
       "title": "美债30年期",
       "unit": "%",
       "value": 5.24
     },
     "US3M": {
-      "as_of": "2026-12-14",
-      "change": 0.02,
+      "as_of": "2026-12-15",
+      "change": 0.0,
       "title": "美债3月期",
       "unit": "%",
       "value": 4.39
     },
     "US5Y": {
-      "as_of": "2026-12-14",
-      "change": -0.03,
+      "as_of": "2026-12-15",
+      "change": -0.04,
       "title": "美债5年期",
       "unit": "%",
-      "value": 4.7
+      "value": 4.66
     },
     "WTI": {
-      "as_of": "2026-12-15",
-      "change": -0.83,
+      "as_of": "2026-12-16",
+      "change": 0.36,
       "title": "WTI原油",
       "unit": "美元/桶",
-      "value": 76.69
+      "value": 76.44
     }
   },
   "sources": {
