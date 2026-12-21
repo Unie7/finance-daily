@@ -1,20 +1,20 @@
 {
   "errors": {},
-  "generated_at": "2026-12-19T23:41:23Z",
+  "generated_at": "2026-12-21T00:05:22Z",
   "indicators": {
     "BRENT": {
-      "as_of": "2026-12-19",
-      "change": null,
+      "as_of": "2026-12-21",
+      "change": 0.59,
       "title": "布伦特原油",
       "unit": "美元/桶",
-      "value": 90.02
+      "value": 90.61
     },
     "DXY": {
-      "as_of": "2026-12-19",
-      "change": 0.395,
+      "as_of": "2026-12-20",
+      "change": 0.057,
       "title": "美元指数",
       "unit": "",
-      "value": 106.12
+      "value": 106.025
     },
     "EFFR": {
       "as_of": "2026-12-17",
@@ -68,11 +68,11 @@
       "value": 4.82
     },
     "WTI": {
-      "as_of": "2026-12-19",
-      "change": 0.09,
+      "as_of": "2026-12-20",
+      "change": 0.53,
       "title": "WTI原油",
       "unit": "美元/桶",
-      "value": 81.6
+      "value": 81.78
     }
   },
   "sources": {
