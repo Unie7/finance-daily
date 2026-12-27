@@ -1,6 +1,6 @@
 {
   "errors": {},
-  "generated_at": "2026-12-26T00:49:42Z",
+  "generated_at": "2026-12-27T00:18:29Z",
   "indicators": {
     "BRENT": {
       "as_of": "2026-12-25",
@@ -68,7 +68,7 @@
       "value": 4.86
     },
     "WTI": {
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "change": -0.66,
       "title": "WTI原油",
       "unit": "美元/桶",
