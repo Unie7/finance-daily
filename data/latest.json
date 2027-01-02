@@ -1,16 +1,16 @@
 {
   "errors": {},
-  "generated_at": "2027-01-01T01:46:31Z",
+  "generated_at": "2027-01-02T01:47:33Z",
   "indicators": {
     "BRENT": {
       "as_of": "2027-01-01",
-      "change": 5.83,
+      "change": null,
       "title": "布伦特原油",
       "unit": "美元/桶",
-      "value": 90.15
+      "value": 90.33
     },
     "DXY": {
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "change": 0.492,
       "title": "美元指数",
       "unit": "",
